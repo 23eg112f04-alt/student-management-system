@@ -1,0 +1,227 @@
+{
+  "info": {
+    "name": "Student Management System API",
+    "description": "Complete collection of Student Management System REST API endpoints",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Students",
+      "item": [
+        {
+          "name": "Get All Students",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/students",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "students"]
+            },
+            "description": "Retrieve all students from the database"
+          },
+          "response": []
+        },
+        {
+          "name": "Get Student by ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/students/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "students", "1"]
+            },
+            "description": "Get a specific student by ID"
+          },
+          "response": []
+        },
+        {
+          "name": "Create New Student",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Alex Thompson\",\n  \"email\": \"alex.thompson@example.com\",\n  \"phone\": \"3333333333\",\n  \"address\": \"654 Maple Street\",\n  \"enrollmentDate\": \"2026-03-15\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/students",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "students"]
+            },
+            "description": "Add a new student to the system"
+          },
+          "response": []
+        },
+        {
+          "name": "Update Student",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"John Smith Updated\",\n  \"email\": \"john.smith@example.com\",\n  \"phone\": \"9999999999\",\n  \"address\": \"999 Oak Street\",\n  \"enrollmentDate\": \"2026-01-20\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/students/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "students", "1"]
+            },
+            "description": "Update an existing student's information"
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Student",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/students/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "students", "1"]
+            },
+            "description": "Delete a student from the system"
+          },
+          "response": []
+        },
+        {
+          "name": "Search Students",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/students/search?q=John",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "students", "search"],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "John"
+                }
+              ]
+            },
+            "description": "Search students by name or email"
+          },
+          "response": []
+        },
+        {
+          "name": "Search by Name",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/students/search/by-name?name=Jane",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "students", "search", "by-name"],
+              "query": [
+                {
+                  "key": "name",
+                  "value": "Jane"
+                }
+              ]
+            },
+            "description": "Search students by name only"
+          },
+          "response": []
+        }
+      ],
+      "description": "Student management endpoints"
+    },
+    {
+      "name": "Sample Requests",
+      "item": [
+        {
+          "name": "Add Student - Example 1",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Michael Brown\",\n  \"email\": \"michael.brown@example.com\",\n  \"phone\": \"5551234567\",\n  \"address\": \"777 Spruce Avenue\",\n  \"enrollmentDate\": \"2026-02-28\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/students",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "students"]
+            },
+            "description": "Add Michael Brown as a new student"
+          },
+          "response": []
+        },
+        {
+          "name": "Add Student - Example 2",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Jennifer Davis\",\n  \"email\": \"jennifer.davis@example.com\",\n  \"phone\": \"5559876543\",\n  \"address\": \"444 Willow Drive\",\n  \"enrollmentDate\": \"2026-03-10\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/students",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "8080",
+              "path": ["api", "students"]
+            },
+            "description": "Add Jennifer Davis as a new student"
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8080"
+    },
+    {
+      "key": "student_id",
+      "value": "1"
+    }
+  ]
+}
+
